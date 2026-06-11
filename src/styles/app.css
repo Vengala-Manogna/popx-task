@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+}
+
+.mobile {
+  width: 375px;
+  min-height: 667px;
+  margin: 40px auto;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.15);
+}
+
+.screen {
+  padding: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.primary { background: #6c25ff; color: white; }
+.secondary { background: #e5d9ff; }
+.gray { background: #ccc; }
+
+.profile {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
